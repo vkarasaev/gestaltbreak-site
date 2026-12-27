@@ -154,3 +154,8 @@ footer{padding-block:38px}
 .leaders .bios p:not(.host-question){margin-bottom:20px;text-wrap:pretty}
 .leaders .bios .host-question{margin-top:auto;max-width:33ch;font-weight:700;font-size:clamp(19px,2vw,23px);line-height:1.28;letter-spacing:-.025em;text-wrap:balance;padding-left:16px;border-left:5px solid var(--coral)}
 .leaders .bios>div+div .host-question{border-color:var(--violet)}
+
+#about .about-intro h2{margin-bottom:64px;text-wrap:balance}
+#about .about-question{font-size:clamp(21px,2vw,26px);font-weight:600;line-height:1.28;letter-spacing:-.02em;text-wrap:balance;color:var(--gold);margin-top:0}
+#about p{text-wrap:pretty}
+@media(max-width:760px){#about .about-intro h2{margin-bottom:42px}}
