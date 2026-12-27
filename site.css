@@ -194,3 +194,42 @@ footer{padding-block:38px}
 .season-note a{display:inline-flex;align-items:center;gap:5px;font-size:16px}
 .telegram-link{color:var(--orange);font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 .telegram-link:hover{color:var(--ink)}
+
+/* Browse by date, then search the whole collection. */
+#front{--section-space:clamp(36px,5vw,64px)}
+#front #afisha{padding-bottom:calc(var(--section-space)*.75)}
+.catalog{display:grid;grid-template-columns:1.08fr 1fr;gap:6%;align-items:center;padding-block:clamp(28px,3vw,42px);margin-bottom:var(--section-space)}
+.catalog h2{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.035em;text-wrap:pretty}
+.catalog h2 .icon{width:.74em;height:.74em;vertical-align:baseline}
+.catalog p{font-size:16px;line-height:1.5;margin:10px 0 0;max-width:39ch;text-wrap:pretty}
+.catalog form{display:flex;align-items:stretch;gap:10px;min-width:0}
+.catalog input{min-width:0;width:100%;border:1px solid #98899e;border-radius:26px;padding:12px 18px;font:inherit;font-size:16px;color:var(--ink);background:#fff}
+.catalog input::placeholder{color:#695a6c;opacity:1}
+.catalog .btn{min-height:48px;padding:12px 24px}
+#front #faq{grid-template-columns:36% minmax(0,1fr)}
+#front #faq h2,#about h2{letter-spacing:-.035em}
+#front #faq h2{font-size:clamp(28px,3vw,38px)}
+#front #about{margin-top:0}
+#front .bar strong{text-wrap:balance}
+footer .telegram-link{display:inline-flex;align-items:center;gap:6px;min-height:44px}
+@media(min-width:761px) and (max-width:960px){
+ #about h2{font-size:clamp(26px,3.55vw,34px)}
+ .catalog{gap:4%}
+ .catalog h2{font-size:22px}
+ .catalog .btn{padding-inline:19px}
+ .catalog input{padding-inline:14px}
+}
+@media(max-width:760px){
+ #front #faq,.catalog{grid-template-columns:minmax(0,1fr);gap:20px}
+ .catalog h2{font-size:clamp(20px,6.1vw,27px)}
+ .catalog p{font-size:15px}
+ .catalog form{gap:8px}
+ .catalog input{padding:10px 14px}
+ .catalog .btn{min-height:46px;padding:10px 19px;font-size:15px}
+ #front .bar strong{line-height:1.55}
+}
+@media(max-width:375px){
+ .catalog{padding-inline:15px}
+ .catalog input{font-size:16px;padding-inline:10px}
+ .catalog .btn{padding-inline:13px}
+}
