@@ -4,17 +4,17 @@ PRODID:-//Gestaltbreak//Lectures//RU
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:tri-kita-2027@gestaltbreak.com
-DTSTAMP:20261227T204137Z
+DTSTAMP:20261227T204358Z
 DTSTART:20270120T160000Z
 DTEND:20270120T180000Z
 SUMMARY:Какая терапия называется гештальт-т
  ерапией?
-URL:https://karasaev.com/gestaltbreak-site/tri-kita/
+URL:https://gestaltbreak.com/tri-kita/
 DESCRIPTION:Обсудим в перерыве. Дата предварит
  ельная. Валерий Карасаев\, Мария Красовс
  кая\, Анатолий Афтенюк. Сохранение даты н
  е регистрирует вас. Условия участия: https:/
- /karasaev.com/gestaltbreak-site/tri-kita/
+ /gestaltbreak.com/tri-kita/
 LOCATION:Zoom
 STATUS:TENTATIVE
 BEGIN:VALARM

@@ -4,17 +4,17 @@ PRODID:-//Gestaltbreak//Lectures//RU
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:tri-kita-2027@gestaltbreak.com
-DTSTAMP:20261227T204137Z
+DTSTAMP:20261227T204358Z
 DTSTART:20270120T160000Z
 DTEND:20270120T180000Z
 SUMMARY:Какая терапия называется гештальт-т
  ерапией?
-URL:https://karasaev.com/gestaltbreak-site/tri-kita/
+URL:https://gestaltbreak.com/tri-kita/
 DESCRIPTION:Обсудим в перерыве. Дата предварит
  ельная. Валерий Карасаев\, Мария Красовс
  кая\, Анатолий Афтенюк. Сохранение даты н
  е регистрирует вас. Условия участия: https:/
- /karasaev.com/gestaltbreak-site/tri-kita/
+ /gestaltbreak.com/tri-kita/
 LOCATION:Zoom
 STATUS:TENTATIVE
 BEGIN:VALARM
@@ -32,15 +32,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:istoriya-2027@gestaltbreak.com
-DTSTAMP:20261227T204137Z
+DTSTAMP:20261227T204358Z
 DTSTART:20270210T160000Z
 DTEND:20270210T180000Z
 SUMMARY:История гештальт-терапии
-URL:https://karasaev.com/gestaltbreak-site/istoriya/
+URL:https://gestaltbreak.com/istoriya/
 DESCRIPTION:Обсудим в перерыве. Дата предварит
  ельная. Юлия Пахота\, Марина Дурнова. Сох
  ранение даты не регистрирует вас. Услови
- я участия: https://karasaev.com/gestaltbreak-site/istoriya/
+ я участия: https://gestaltbreak.com/istoriya/
 LOCATION:Zoom
 STATUS:TENTATIVE
 BEGIN:VALARM
@@ -56,16 +56,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:filosofiya-2027@gestaltbreak.com
-DTSTAMP:20261227T204137Z
+DTSTAMP:20261227T204358Z
 DTSTART:20270224T160000Z
 DTEND:20270224T180000Z
 SUMMARY:Философия гештальт-терапии
-URL:https://karasaev.com/gestaltbreak-site/filosofiya/
+URL:https://gestaltbreak.com/filosofiya/
 DESCRIPTION:Обсудим в перерыве. Дата предварит
  ельная. Елизавета Савченко\, София Авдюх
  ина\, Анна Филимонова. Сохранение даты не
-  регистрирует вас. Условия участия: https://k
- arasaev.com/gestaltbreak-site/filosofiya/
+  регистрирует вас. Условия участия: https://g
+ estaltbreak.com/filosofiya/
 LOCATION:Zoom
 STATUS:TENTATIVE
 BEGIN:VALARM
@@ -81,16 +81,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kontakt-2027@gestaltbreak.com
-DTSTAMP:20261227T204137Z
+DTSTAMP:20261227T204358Z
 DTSTART:20270310T160000Z
 DTEND:20270310T180000Z
 SUMMARY:Контакт и творческое приспособление
-URL:https://karasaev.com/gestaltbreak-site/kontakt/
+URL:https://gestaltbreak.com/kontakt/
 DESCRIPTION:Обсудим в перерыве. Дата предварит
  ельная. Елена Полонецкая\, Наталья Разум
  ова. Сохранение даты не регистрирует вас
- . Условия участия: https://karasaev.com/gestaltbreak-site/ko
- ntakt/
+ . Условия участия: https://gestaltbreak.com/kontakt/
 LOCATION:Zoom
 STATUS:TENTATIVE
 BEGIN:VALARM
