@@ -58,22 +58,6 @@ async function duplicate(value,box){
  try{await navigator.clipboard.writeText(value);box.textContent='Скопировано'}
  catch{const area=document.createElement('textarea');area.value=value;area.readOnly=true;box.textContent='Выделите и скопируйте текст';box.append(area);area.select()}
 }
-const pitch=$('#pitch');
-if(pitch){
- pitch.hidden=false;
- const draft=$('#draft');
- pitch.addEventListener('input',()=>{draft.hidden=true});
- pitch.addEventListener('submit',e=>{
-  e.preventDefault();
-  const data=Object.fromEntries(new FormData(pitch));
-  const msg=['Валерий, здравствуйте! Хотим предложить доклад.', 'Тема: '+data.title.trim(),'Участники: '+data.authors.trim(),'Вопрос: '+data.question.trim(),'Удобные среды: '+(data.dates.trim()||'обсудим')].join('\n');
-  $('#draft textarea').value=msg;
-  $('#draft a').href='https://t.me/vkarasaev?text='+encodeURIComponent(msg);
-  $('#draft [role=status]').textContent='';draft.hidden=false;
-  $('#draft textarea').focus();draft.scrollIntoView({block:'center'});
- });
- $('[data-duplicate]').onclick=()=>duplicate($('#draft textarea').value,$('#draft [role=status]'));
-}
 for(const block of $$('.share')){
  const {url,copy}=block.dataset,options=block.querySelector('.share-options'),status=options.querySelector('[role=status]');
  const button=block.querySelector('[data-share]');

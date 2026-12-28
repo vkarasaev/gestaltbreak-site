@@ -238,9 +238,8 @@ footer .telegram-link{display:inline-flex;align-items:center;gap:6px;min-height:
 footer{flex-wrap:wrap}
 .tagline,.summary>small{font-size:14px;font-weight:600;color:#693b68;display:block;margin-bottom:12px}
 #front #faq{margin-bottom:0}
-#faq .link,#about .btn,.bios .link,.dark .join+.link{display:inline-block;margin-top:18px}
+#faq .link,.bios .link,.dark .join+.link{display:inline-block;margin-top:18px}
 #faq p{font-size:16px}
-#about .btn{display:inline-flex}
 .resource .link{color:var(--orange)}
 .facilitators .more-person{grid-column:1/-1}
 .photos figure>a{display:block}
@@ -264,15 +263,9 @@ footer{flex-wrap:wrap}
 .who>img{width:100%;border-radius:var(--round);aspect-ratio:4/5;object-fit:cover}
 .who h1{font-size:clamp(32px,4vw,50px);margin:12px 0;letter-spacing:-.04em}
 .who p{max-width:50ch}
-.who h3,.proposal h2{margin-top:36px}
+.who h3{margin-top:36px}
 .who .role{font-size:17px}
 .contribution{margin:25px 0;border-top:var(--edge);padding-top:16px;max-width:65ch}
-.proposal{max-width:810px;margin:auto}
-#pitch{margin:32px 0;padding:var(--pad)}
-#pitch label{display:block;margin-bottom:20px;font-weight:600}
-#pitch input,#pitch textarea{display:block;width:100%;font:400 16px/1.5 Onest,Arial,sans-serif;background:#fffdf9;border:1px solid #a29695;border-radius:10px;padding:12px;color:var(--ink);margin-top:6px;resize:vertical}
-#pitch p{font-size:15px;margin-top:22px}
-#draft{margin-top:28px}
 .shelf{position:relative}
 .book-link:after{content:'';position:absolute;inset:0}
 .shelf .available,.shelf .names a{position:relative;z-index:1;text-decoration:underline;text-underline-offset:3px}
@@ -291,7 +284,6 @@ footer{flex-wrap:wrap}
  .who h1{overflow-wrap:anywhere}
  .resource>div+div{justify-items:start}
  .share-options .link{min-height:36px}
- #pitch{padding:18px}
 }
 .premiere .tagline{color:#f4ddff}
 #people .bios>div>.link{margin-top:auto;padding-top:18px}
