@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:tri-kita-2027@gestaltbreak.com
 SEQUENCE:1
-DTSTAMP:20261230T060523Z
+DTSTAMP:20261230T093543Z
 DTSTART:20270120T160000Z
 DTEND:20270120T180000Z
 SUMMARY:Какая терапия называется гештальт-т
@@ -35,7 +35,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:istoriya-2027@gestaltbreak.com
 SEQUENCE:1
-DTSTAMP:20261230T060523Z
+DTSTAMP:20261230T093543Z
 DTSTART:20270210T160000Z
 DTEND:20270210T180000Z
 SUMMARY:История гештальт-терапии
@@ -61,7 +61,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:kontakt-2027@gestaltbreak.com
 SEQUENCE:1
-DTSTAMP:20261230T060523Z
+DTSTAMP:20261230T093543Z
 DTSTART:20270224T160000Z
 DTEND:20270224T180000Z
 SUMMARY:Контакт и творческое приспособление
@@ -89,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tsikl-opyta-2027@gestaltbreak.com
 SEQUENCE:0
-DTSTAMP:20261230T060523Z
+DTSTAMP:20261230T093543Z
 DTSTART:20270310T160000Z
 DTEND:20270310T180000Z
 SUMMARY:Цикл опыта. Эксперименты и интервенц
@@ -113,33 +113,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Цикл опыта. Эксперименты и интерве
  нции
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fokusy-supervizii-2027@gestaltbreak.com
-SEQUENCE:0
-DTSTAMP:20261230T060523Z
-DTSTART:20270324T160000Z
-DTEND:20270324T180000Z
-SUMMARY:Фокусы супервизии
-URL:https://www.gestaltbreak.com/fokusy-supervizii/
-DESCRIPTION:Обсудим в перерыве. Дата предварит
- ельная. Ляйсан Сиреневна\, Лейла Аблязов
- а. 19:05 мск · Доклад. 20:20 мск · Разговор с ве
- дущими и участниками. Сохранение даты не
-  регистрирует вас. Условия участия: https://w
- ww.gestaltbreak.com/fokusy-supervizii/
-LOCATION:Zoom
-STATUS:TENTATIVE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Фокусы супервизии
-TRIGGER:-P3D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Фокусы супервизии
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
