@@ -4,20 +4,21 @@ PRODID:-//Gestaltbreak//Lectures//RU
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:tri-kita-2027@gestaltbreak.com
-DTSTAMP:20261227T223215Z
+SEQUENCE:1
+DTSTAMP:20261230T055344Z
 DTSTART:20270120T160000Z
 DTEND:20270120T180000Z
 SUMMARY:Какая терапия называется гештальт-т
  ерапией?
 URL:https://www.gestaltbreak.com/tri-kita/
-DESCRIPTION:Обсудим в перерыве. Дата предварит
- ельная. Валерий Карасаев\, Мария Красовс
- кая\, Анатолий Афтенюк. 19:05 мск · Доклад. 20
- :20 мск · Разговор с ведущими и участникам
- и. Сохранение даты не регистрирует вас. У
- словия участия: https://www.gestaltbreak.com/tri-kita/
+DESCRIPTION:Обсудим в перерыве. Валерий Караса
+ ев\, Мария Красовская\, Анатолий Афтенюк. 
+ 19:05 мск · Доклад. 20:20 мск · Разговор с веду
+ щими и участниками. Сохранение даты не р
+ егистрирует вас. Условия участия: https://www.
+ gestaltbreak.com/tri-kita/
 LOCATION:Zoom
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Какая терапия называется гештальт
@@ -33,19 +34,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:istoriya-2027@gestaltbreak.com
-DTSTAMP:20261227T223215Z
+SEQUENCE:1
+DTSTAMP:20261230T055344Z
 DTSTART:20270210T160000Z
 DTEND:20270210T180000Z
 SUMMARY:История гештальт-терапии
 URL:https://www.gestaltbreak.com/istoriya/
-DESCRIPTION:Обсудим в перерыве. Дата предварит
- ельная. Юлия Пахота\, Марина Дурнова. 19:05 
- мск · Доклад. 20:20 мск · Разговор с ведущим
- и и участниками. Сохранение даты не реги
- стрирует вас. Условия участия: https://www.gestal
- tbreak.com/istoriya/
+DESCRIPTION:Обсудим в перерыве. Юлия Пахота\, М
+ арина Дурнова. 19:05 мск · Доклад. 20:20 мск · 
+ Разговор с ведущими и участниками. Сохра
+ нение даты не регистрирует вас. Условия 
+ участия: https://www.gestaltbreak.com/istoriya/
 LOCATION:Zoom
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:История гештальт-терапии
@@ -54,50 +55,24 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:История гештальт-терапии
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:filosofiya-2027@gestaltbreak.com
-DTSTAMP:20261227T223215Z
-DTSTART:20270224T160000Z
-DTEND:20270224T180000Z
-SUMMARY:Философия гештальт-терапии
-URL:https://www.gestaltbreak.com/filosofiya/
-DESCRIPTION:Обсудим в перерыве. Дата предварит
- ельная. Елизавета Савченко\, София Авдюх
- ина\, Анна Филимонова. 19:05 мск · Доклад. 20:2
- 0 мск · Разговор с ведущими и участниками
- . Сохранение даты не регистрирует вас. Ус
- ловия участия: https://www.gestaltbreak.com/filosofiya/
-LOCATION:Zoom
-STATUS:TENTATIVE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Философия гештальт-терапии
-TRIGGER:-P3D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Философия гештальт-терапии
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kontakt-2027@gestaltbreak.com
-DTSTAMP:20261227T223215Z
-DTSTART:20270310T160000Z
-DTEND:20270310T180000Z
+SEQUENCE:1
+DTSTAMP:20261230T055344Z
+DTSTART:20270224T160000Z
+DTEND:20270224T180000Z
 SUMMARY:Контакт и творческое приспособление
 URL:https://www.gestaltbreak.com/kontakt/
-DESCRIPTION:Обсудим в перерыве. Дата предварит
- ельная. Елена Полонецкая\, Наталья Разум
- ова. 19:05 мск · Доклад. 20:20 мск · Разговор с 
- ведущими и участниками. Сохранение даты 
- не регистрирует вас. Условия участия: https
- ://www.gestaltbreak.com/kontakt/
+DESCRIPTION:Обсудим в перерыве. Елена Полонецк
+ ая\, Наталья Разумова. 19:05 мск · Доклад. 20:2
+ 0 мск · Разговор с ведущими и участниками
+ . Сохранение даты не регистрирует вас. Ус
+ ловия участия: https://www.gestaltbreak.com/kontakt/
 LOCATION:Zoom
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Контакт и творческое приспособлен
@@ -108,6 +83,33 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Контакт и творческое приспособлен
  ие
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fokusy-supervizii-2027@gestaltbreak.com
+SEQUENCE:0
+DTSTAMP:20261230T055344Z
+DTSTART:20270324T160000Z
+DTEND:20270324T180000Z
+SUMMARY:Фокусы супервизии
+URL:https://www.gestaltbreak.com/fokusy-supervizii/
+DESCRIPTION:Обсудим в перерыве. Дата предварит
+ ельная. Ляйсан Сиреневна\, Лейла Аблязов
+ а. 19:05 мск · Доклад. 20:20 мск · Разговор с ве
+ дущими и участниками. Сохранение даты не
+  регистрирует вас. Условия участия: https://w
+ ww.gestaltbreak.com/fokusy-supervizii/
+LOCATION:Zoom
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фокусы супервизии
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фокусы супервизии
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

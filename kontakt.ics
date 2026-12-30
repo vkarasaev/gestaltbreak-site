@@ -4,19 +4,19 @@ PRODID:-//Gestaltbreak//Lectures//RU
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:kontakt-2027@gestaltbreak.com
-DTSTAMP:20261227T223215Z
-DTSTART:20270310T160000Z
-DTEND:20270310T180000Z
+SEQUENCE:1
+DTSTAMP:20261230T055344Z
+DTSTART:20270224T160000Z
+DTEND:20270224T180000Z
 SUMMARY:Контакт и творческое приспособление
 URL:https://www.gestaltbreak.com/kontakt/
-DESCRIPTION:Обсудим в перерыве. Дата предварит
- ельная. Елена Полонецкая\, Наталья Разум
- ова. 19:05 мск · Доклад. 20:20 мск · Разговор с 
- ведущими и участниками. Сохранение даты 
- не регистрирует вас. Условия участия: https
- ://www.gestaltbreak.com/kontakt/
+DESCRIPTION:Обсудим в перерыве. Елена Полонецк
+ ая\, Наталья Разумова. 19:05 мск · Доклад. 20:2
+ 0 мск · Разговор с ведущими и участниками
+ . Сохранение даты не регистрирует вас. Ус
+ ловия участия: https://www.gestaltbreak.com/kontakt/
 LOCATION:Zoom
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Контакт и творческое приспособлен

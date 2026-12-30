@@ -124,7 +124,7 @@ function meetingClock(){
   h.textContent=next?next.querySelector('h3').textContent:'Разговоры о гештальт-терапии';
   link.href=next?next.href:'/library/';link.className='btn';link.textContent=next?'О ближайшей встрече':'Открыть библиотеку';
   head.append(h,link);$('.premiere').after(head);
-  for(const s of $$('.summary>small'))s.hidden=true;
+  for(const s of $$('.summary>.nearest'))s.hidden=true;
   const save=$('[data-open=all]');if(save)save.hidden=true;
   const info=$('#afisha .bar strong');if(info)info.textContent=next?'На каждую встречу можно прийти отдельно.':'Новые даты опубликуем в Telegram.';
   if(!next)$('.switch').hidden=true;

@@ -52,7 +52,7 @@ header{padding:27px 2px}.logo{font-size:20px;font-weight:800;letter-spacing:-.03
 .leadtime{color:inherit;gap:10px;font-size:17px;font-weight:500;margin:36px 0 20px}.leadtime .icon{color:var(--gold);width:23px;height:23px}.leadtime span:before{content:'·';padding-right:10px}.leadtime time{font-weight:600}.actions{gap:22px}.premiere .actions{margin:0}.actions strong{font-size:15px}
 .premiere .btn,.dark .btn{background:var(--gold);color:var(--ink);font-weight:700}.premiere .btn:hover,.dark .btn:hover{background:#ffe97a}.premiere a:focus-visible,.dark :focus-visible{outline-color:var(--paper)}
 .cast,.premiere .cast{align-self:stretch;width:100%;margin:0;max-width:none;position:relative}
-.tone01{--alt:#c0a2ff;--burst:var(--gold)}.tone02{--alt:#ff623f;--burst:#fff5be}.tone03{--alt:#77d1ad;--burst:#582550}.tone04{--alt:#ffcd49;--burst:#472764}
+.tone01{--alt:#c0a2ff;--burst:var(--gold)}.tone02{--alt:#ff623f;--burst:#fff5be}
 .poster,.cast .poster{height:100%;width:100%;position:relative;padding:0;overflow:hidden;background:var(--ink);justify-content:center;isolation:isolate}
 .print{width:100%;height:100%;position:absolute;inset:0;z-index:-1}
 .spark{color:var(--burst);position:absolute;height:auto;right:9%;top:7%;width:13%;transform:rotate(8deg)}
@@ -295,3 +295,14 @@ footer{flex-wrap:wrap}
 .hero .available{display:inline-block;margin-top:16px}
 .entry-note{font-size:15px;margin-top:12px}
 .media audio{display:block;width:min(100%,560px)}
+
+/* Состояние даты сохраняется и при переключении в календарь. */
+.tone03{--alt:#ffcd49;--burst:#472764}.tone04{--alt:#77d1ad;--burst:#582550}
+.tone05{--alt:#ffce45;--burst:var(--ink)}
+.contribution .pending,.summary>.pending,.line .pending,.next .pending,.hero [data-state].pending{display:block;color:#92371d;font-weight:600;font-size:14px;line-height:1.35}
+.line .pending,.next .pending{margin-top:5px}
+.summary>.pending{margin-bottom:7px}
+.poster figure .initial,.who>.initial{aspect-ratio:4/5;width:100%;background:#f1e8ff;border-radius:0;color:var(--ink);font-size:12cqw;font-weight:700}
+.who>.initial{background:var(--gold);border-radius:var(--round);font-size:clamp(36px,6vw,72px);max-width:250px}
+.names .initial,.bios .initial{background:#f1e8ff;color:var(--ink)}
+@media(max-width:760px){.who>.initial{width:136px}.summary>.pending{font-size:13px}}
