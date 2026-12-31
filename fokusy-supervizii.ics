@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gestaltbreak//Lectures//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:fokusy-supervizii-2027@gestaltbreak.com
+SEQUENCE:1
+DTSTAMP:20261231T083127Z
+DTSTART:20270519T160000Z
+DTEND:20270519T180000Z
+SUMMARY:Фокусы супервизии
+URL:https://www.gestaltbreak.com/fokusy-supervizii/
+DESCRIPTION:Обсудим в перерыве. Ляйсан Сиренев
+ на\, Лейла Аблязова. 19:05 мск · Доклад. 20:20 м
+ ск · Разговор с ведущими и участниками. С
+ охранение даты не регистрирует вас. Усло
+ вия участия: https://www.gestaltbreak.com/fokusy-supervizii/
+LOCATION:Zoom
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фокусы супервизии
+TRIGGER:-P3D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Фокусы супервизии
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:tri-kita-2027@gestaltbreak.com
 SEQUENCE:1
-DTSTAMP:20261230T093543Z
+DTSTAMP:20261231T083127Z
 DTSTART:20270120T160000Z
 DTEND:20270120T180000Z
 SUMMARY:Какая терапия называется гештальт-т
@@ -35,7 +35,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:istoriya-2027@gestaltbreak.com
 SEQUENCE:1
-DTSTAMP:20261230T093543Z
+DTSTAMP:20261231T083127Z
 DTSTART:20270210T160000Z
 DTEND:20270210T180000Z
 SUMMARY:История гештальт-терапии
@@ -60,10 +60,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kontakt-2027@gestaltbreak.com
-SEQUENCE:1
-DTSTAMP:20261230T093543Z
-DTSTART:20270224T160000Z
-DTEND:20270224T180000Z
+SEQUENCE:2
+DTSTAMP:20261231T083127Z
+DTSTART:20270310T160000Z
+DTEND:20270310T180000Z
 SUMMARY:Контакт и творческое приспособление
 URL:https://www.gestaltbreak.com/kontakt/
 DESCRIPTION:Обсудим в перерыве. Елена Полонецк
@@ -87,32 +87,28 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tsikl-opyta-2027@gestaltbreak.com
-SEQUENCE:0
-DTSTAMP:20261230T093543Z
-DTSTART:20270310T160000Z
-DTEND:20270310T180000Z
-SUMMARY:Цикл опыта. Эксперименты и интервенц
- ии
-URL:https://www.gestaltbreak.com/tsikl-opyta/
-DESCRIPTION:Обсудим в перерыве. Дата предварит
- ельная. Александра Фомина\, Юлия Вдовушк
- ина. 19:05 мск · Доклад. 20:20 мск · Разговор с 
- ведущими и участниками. Сохранение даты 
- не регистрирует вас. Условия участия: https
- ://www.gestaltbreak.com/tsikl-opyta/
+UID:fokusy-supervizii-2027@gestaltbreak.com
+SEQUENCE:1
+DTSTAMP:20261231T083127Z
+DTSTART:20270519T160000Z
+DTEND:20270519T180000Z
+SUMMARY:Фокусы супервизии
+URL:https://www.gestaltbreak.com/fokusy-supervizii/
+DESCRIPTION:Обсудим в перерыве. Ляйсан Сиренев
+ на\, Лейла Аблязова. 19:05 мск · Доклад. 20:20 м
+ ск · Разговор с ведущими и участниками. С
+ охранение даты не регистрирует вас. Усло
+ вия участия: https://www.gestaltbreak.com/fokusy-supervizii/
 LOCATION:Zoom
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Цикл опыта. Эксперименты и интерве
- нции
+DESCRIPTION:Фокусы супервизии
 TRIGGER:-P3D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Цикл опыта. Эксперименты и интерве
- нции
+DESCRIPTION:Фокусы супервизии
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
