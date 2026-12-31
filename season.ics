@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:tri-kita-2027@gestaltbreak.com
 SEQUENCE:1
-DTSTAMP:20261231T083127Z
+DTSTAMP:20261231T092103Z
 DTSTART:20270120T160000Z
 DTEND:20270120T180000Z
 SUMMARY:Какая терапия называется гештальт-т
@@ -34,17 +34,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:istoriya-2027@gestaltbreak.com
-SEQUENCE:1
-DTSTAMP:20261231T083127Z
+SEQUENCE:2
+DTSTAMP:20261231T092103Z
 DTSTART:20270210T160000Z
 DTEND:20270210T180000Z
 SUMMARY:История гештальт-терапии
 URL:https://www.gestaltbreak.com/istoriya/
-DESCRIPTION:Обсудим в перерыве. Юлия Пахота\, М
- арина Дурнова. 19:05 мск · Доклад. 20:20 мск · 
- Разговор с ведущими и участниками. Сохра
- нение даты не регистрирует вас. Условия 
- участия: https://www.gestaltbreak.com/istoriya/
+DESCRIPTION:Обсудим в перерыве. Юлия Пахота. 19:0
+ 5 мск · Доклад. 20:20 мск · Разговор с ведущи
+ ми и участниками. Сохранение даты не рег
+ истрирует вас. Условия участия: https://www.gest
+ altbreak.com/istoriya/
 LOCATION:Zoom
 STATUS:CONFIRMED
 BEGIN:VALARM
@@ -61,7 +61,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:kontakt-2027@gestaltbreak.com
 SEQUENCE:2
-DTSTAMP:20261231T083127Z
+DTSTAMP:20261231T092103Z
 DTSTART:20270310T160000Z
 DTEND:20270310T180000Z
 SUMMARY:Контакт и творческое приспособление
@@ -89,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fokusy-supervizii-2027@gestaltbreak.com
 SEQUENCE:1
-DTSTAMP:20261231T083127Z
+DTSTAMP:20261231T092103Z
 DTSTART:20270519T160000Z
 DTEND:20270519T180000Z
 SUMMARY:Фокусы супервизии
